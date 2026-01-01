@@ -1,0 +1,22 @@
+name: mathml_flutter_example
+description: Example app for mathml_flutter package
+
+publish_to: 'none'
+
+environment:
+  sdk: ^3.5.0
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  mathml_flutter:
+    path: ../
+
+dev_dependencies:
+  flutter_lints: ^3.0.0
+  flutter_driver:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

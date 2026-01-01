@@ -1,0 +1,28 @@
+name: mathml_flutter
+description: A Flutter package for rendering MathML Core specification using custom RenderObjects.
+version: 0.1.0
+homepage: https://github.com/jacobdam/mathml-flutter
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  xml: ^6.3.0
+  path_parsing: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  assets:
+    - assets/fonts/
+
+  fonts:
+    - family: STIXTwoMath
+      fonts:
+        - asset: assets/fonts/STIXTwoMath-Regular.otf
